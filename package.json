@@ -1,0 +1,52 @@
+{
+  "name": "platoon-task-manager",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@expo/vector-icons": "^15.1.1",
+    "@hookform/resolvers": "^5.2.2",
+    "@react-native-async-storage/async-storage": "^3.0.2",
+    "@react-navigation/bottom-tabs": "^7.15.10",
+    "@react-navigation/native": "^7.2.2",
+    "@supabase/supabase-js": "^2.104.1",
+    "babel-preset-expo": "^55.0.18",
+    "date-fns": "^4.1.0",
+    "expo": "~54.0.33",
+    "expo-constants": "^55.0.15",
+    "expo-font": "^55.0.6",
+    "expo-linking": "^55.0.14",
+    "expo-router": "~3.5.0",
+    "expo-secure-store": "^55.0.13",
+    "expo-splash-screen": "^55.0.19",
+    "expo-status-bar": "~3.0.9",
+    "expo-updates": "^55.0.21",
+    "react": "19.1.0",
+    "react-dom": "^19.1.0",
+    "react-hook-form": "^7.73.1",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "^2.31.1",
+    "react-native-paper": "^5.15.1",
+    "react-native-reanimated": "^3.10.1",
+    "react-native-safe-area-context": "^5.7.0",
+    "react-native-screens": "^4.24.0",
+    "react-native-svg": "^15.15.4",
+    "react-native-vector-icons": "^10.3.0",
+    "react-native-web": "^0.21.2",
+    "react-native-worklets-core": "^1.6.3",
+    "victory-native": "^41.20.2",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
